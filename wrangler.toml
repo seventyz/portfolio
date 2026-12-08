@@ -1,0 +1,5 @@
+name = "zoi-goebel"
+compatibility_date = "2026-12-08"
+
+[assets]
+directory = "./_site/"
