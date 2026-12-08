@@ -9,10 +9,10 @@ github_username: seventyz
 linkedin_username: zoi-goebel
 
 # External API
-data-repo: "seventyz/portfolio"
-data-repo-id: "R_kgDOWMCPmw"
-data-category: "Q&A"
-data-category-id: "DIC_kwDOWMCPm84DNAU4"
+giscus_repo: "seventyz/portfolio"
+giscus_repoId: "R_kgDOWMCPmw"
+giscus_category: "Q&A"
+giscus_categoryId: "DIC_kwDOWMCPm84DNAU4"
 goatcounter_code: seventyz
 google_analytics:
 
