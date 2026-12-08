@@ -9,10 +9,10 @@ github_username: seventyz
 linkedin_username: zoi-goebel
 
 # External API
-giscus_repo: "byanko55/jekyll-theme-satellite"
-giscus_repoId: "R_kgDOJ6fqWg"
-giscus_category: "Q&A"
-giscus_categoryId: "DIC_kwDOJ6fqWs4Cc7p7"
+data-repo="seventyz/portfolio"
+data-repo-id="R_kgDOWMCPmw"
+data-category="Q&A"
+data-category-id="DIC_kwDOWMCPm84DNAU4"
 goatcounter_code: seventyz
 google_analytics:
 
