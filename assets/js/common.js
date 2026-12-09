@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function(){
         });
     }
     else {
-        isDarkMode = false;
+        isDarkMode = true;
     }
 
     // navigation (mobile)
