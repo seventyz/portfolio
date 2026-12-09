@@ -1,6 +1,7 @@
 ---
 title: "SQL Injection | North Pole Task Tracker"
 date: "2026-12-09"
+thumbnail: "https://images.contentstack.io/v3/assets/bltabe50a4554f8e97f/blt8fe6225ab919c021/6ad7b209f07733326bf8ad92/HHC26_19.10_1Web_1168x860.jpg?width=3840&quality=75&format=webp"
 ---
 
 ### Introduction
