@@ -6,7 +6,7 @@ bookmark: true
 ---
 # Welcome
 ***
-My name is Zoi Goebel. I am a recent graduate of the SANS Cyber Academy Program who is currently pursuing a full time position in cyber. My path has been a little different than most, but I have always been know to find my own way.
+My name is Zoi Goebel. I am a recent graduate of the SANS Cyber Academy Program who is currently pursuing a full time position in cyber. My path has been a little different than most, but I have always been known to find my own way.
 
 In 2025, I graduated from Iowa State University with my bachelor’s in genetics but came to realize that I was not well suited for lab work and wanted to pursue something else. A friend of mine, who now works for Google, recommended that I apply to the SANS Cyber Academy, and I was accepted into the Winter 2026 cohort.
 
