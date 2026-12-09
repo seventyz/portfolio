@@ -1,6 +1,7 @@
 ---
 title: "About"
 date: "2026-12-08"
+thumbnail: "https://images.pexels.com/photos/38524143/pexels-photo-38524143.jpeg"
 bookmark: true
 ---
 # Welcome
