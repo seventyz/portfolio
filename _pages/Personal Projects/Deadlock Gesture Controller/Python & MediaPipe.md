@@ -10,7 +10,7 @@ thumbnail: "/assets/img/thumbnail/deadlock.jpg"
 
 ### Introduction
 ***
-In order to create a gesture controller that is capable of recognizing the first thing I found while searching the web was the MediaPipe framework. The MediaPipe framework allows users to use local machine learning (ML) solutions to analyze data like video, images, or audio. One specific "task" known as [MediaPipe Gesture Recognizer](https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer?tab=Python#handle_and_display_results) recognizes several gestures in real time, and returns not only the recognized gesture as a result, but also landmarks of the detected hands.
+In order to create a gesture controller that is capable of recognizing hands the first thing I found while searching the web was the MediaPipe framework. The MediaPipe framework allows users to use local machine learning (ML) solutions to analyze data like video, images, or audio. One specific "task" known as [MediaPipe Gesture Recognizer](https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer?tab=Python#handle_and_display_results) recognizes several gestures in real time, and returns not only the recognized gesture as a result, but also landmarks of the detected hands.
 
 
 ### Coding
