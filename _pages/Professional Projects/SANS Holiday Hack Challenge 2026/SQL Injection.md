@@ -4,7 +4,7 @@ date: "2026-12-09"
 thumbnail: "https://images.contentstack.io/v3/assets/bltabe50a4554f8e97f/blt8fe6225ab919c021/6ad7b209f07733326bf8ad92/HHC26_19.10_1Web_1168x860.jpg?width=3840&quality=75&format=webp"
 ---
 
-### Introduction
+# Introduction
 ***
 **Challenge: A task-tracker web app with a login page and a search box. Get past the login without a password, then read another user's task list.**
 ![menu](/assets/img/SANS%20Holiday%20Hack%20Challenge%202026/menu.png "menu")
@@ -14,7 +14,7 @@ Important Hints provided:
 - The username field checks itself carefully. The password field is far more trusting. See what happens when you make the database say yes no matter what you typed.
 - The sign-up form tells you if a username is already taken. Maybe there's a way to use that with the list of elf names?
 
-### Solution
+# Solution
 ***
 The first thing I noticed was that the username field validates input by only allowing alphanumeric characters, however the password field is more lieniant. After attempting a login, we are able to view the POST request response and can view the validation functions being performed.
 
