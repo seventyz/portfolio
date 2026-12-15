@@ -144,7 +144,7 @@ Using this information, this was the final script I landed on for my original at
 
 
 
-A lesson I have learned while writing this is to *always record during the process* instead of afterwards. Upon trying to replicate the original results, I received the **Challenge Completed** message, when originally I had been given feedback that my timing between POST requests was wrong—which led me to also attempt the original suggestion by Gemini.
+A lesson I have learned while writing this is to *always record during the process* instead of afterwards. Upon trying to replicate the original results, I received the **Challenge Completed** message, when originally I had been given feedback that my timing between POST requests was wrong, which led me to also attempt the original suggestion by Gemini.
 
 Using the same assumptions from the other script and a lot of help from Gemini, I was able to create a script that intercepts any submit-score outbound API call and alters the variables as the game is running to appear as though I am playing perfectly:
 
