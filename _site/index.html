@@ -152,6 +152,7 @@
             
             
             
+            
 
     
     
@@ -317,6 +318,97 @@
 </h1>
 <div id="category-list">
     <ul class="paginated-list" data-current-page="1" aria-live="polite">
+        <li class="paginated-item">
+                <div id="article_content">
+                    <div class="thumbnail_zone">
+                        
+                            <a href="/Professional%20Projects/SANS%20Holiday%20Hack%20Challenge%202026/5n4ck3y.html" class="thumbnail_post" loading="lazy" aria-label="thumbnail_post" style="background-image:url('/assets/img/SANS Holiday Hack Challenge 2026/snackey.png') !important"></a>
+                        
+                    </div>
+                    <div class="box_contents">
+                        <a href="/Professional%20Projects/SANS%20Holiday%20Hack%20Challenge%202026/5n4ck3y.html"><h1 class="title_post">5n4ck3y | JavaScript Prototype Pollution</h1></a>
+                        <a href="/Professional%20Projects/SANS%20Holiday%20Hack%20Challenge%202026/5n4ck3y.html" class="txt_post">
+                            Introduction
+
+Challenge: A vending-machine keypad and the maintenance terminal beside it. Start with the code on the vend ticket, and finish by vending a badge.
+
+
+
+To start this challenge you will have to obtain the “Crumpled 5N4CK3Y Ticket”. If you are in the CTF mode you should be able to click a button underneath the “5n4ck3y” in the Objectives tab to obtain it.
+
+Located in the game world is the 5n4ck3y vending machine and the maintenance terminal adjacent to it. You will need to click on both of these objects in order to finish this challenge. I was playing in the CTF mode up to this point and became stuck halfway through the challenge since I didn’t realize the maintenance terminal was seperate from the vending machine.
+
+
+
+Solution
+
+Before we look at the vending machine code pad, we have received a crumpled 5N4CK3Y ticket. Here is its description:
+
+
+
+Using this information, lets go ahead and enter 1337 to the vending machine code pad.
+
+
+
+After we input the code, the machine starts to flash a bright light and play a tone. We can deduce that this is morse code either from looking through the game files or the hint left behind on the display.
+
+
+
+
+Looking up what CQ means, we can see that it is a station call used by wireless operators that are communicating in Morse code.
+
+For the next step, I used Audacity to record the morse code audio and save it as a .WAV file.
+
+I set my recording device to headphones/speakers in order to record my desktop audio output.
+
+
+We can then upload this to a site that can translate morse code from an audio file.
+
+We get the result of “Y0UR4H4CK3RH4RRY”.
+
+Another way to obtain this code is by observing in the Tools console the POST request submitted by the program when entering 1337 into the code panel:
+
+
+Switching over to the maintenance terminal we can see that in order to access it we need a service code:
+
+
+
+After inputing “Y0UR4H4CK3RH4RRY” we gain access to the console:
+
+
+The only thing we can edit here is our Machine Preferences, and there is a useful hint at the bottom:
+Stuck? The vault checks an isAdmin flag your guest session doesn’t have. Ask yourself: in JavaScript, where else can a property come from if an object doesn’t define it itself?
+
+From a quick google search, we are able to find that the way JavaScript implements inheritance is through the use of prototypes. Each object, due to inheritance, references a prototype, which is itself an object, and also has a prototype. This repeats until we reach the fundamental prototype called Object.prototype, which has a prototype of null. MDN Docs
+
+Javascript also allows the user to add inherited properties at runtime by modifying an object’s prototypes. So, in a prototype pollution attack, the attacker changes a built in prototype, causing all derived objects to have that property.
+
+The main attack vector is the __proto__ property, which is an accessor property of the fundamental prototype Object. Normally, parsing JSON payloads with the _proto_ property would just create an object with _proto_ as a property, but if that object is later merged with another object it will change the prototype of the target object.
+
+In the maintenance console of our challenge, we can see we have the ability to edit the machine preferences. It also indicates that it merges the JSON using a POST request to /api/config:
+
+
+If we overwrite the current json with ”{“_proto_”: {“isAdmin”: true}}” (using the hint from earlier), we can see that our preferences are saved and re-check our vault access:
+
+
+Returning to the vending machine, we can type our code in and complete the challenge:
+
+
+Thanks for reading!
+
+
+                        </a>
+                        <div class="info-post">
+                                <a href="/Professional%20Projects" class="category">Professional Projects</a>
+                            
+                                <span class="date">· 2026-12-17</span>
+                            
+                        </div>
+                    </div>
+                </div>
+            </li>
+        
+        
         <li class="paginated-item">
                 <div id="article_content">
                     <div class="thumbnail_zone">
@@ -1401,6 +1493,17 @@ Thanks for reading!
             'url'      : "/Professional%20Projects/SANS%20Holiday%20Hack%20Challenge%202026/Buffer%20Overflow.html",
             'image'    : "/assets/img/thumbnail/GDB_Archer_Fish_by_Andreas_Arnez.svg.webp",
             'date'     : "2026-12-15"
+        });
+    
+
+        posts.push({
+            'title'    : "5n4ck3y | JavaScript Prototype Pollution",
+            'path'     : "Professional Projects > SANS Holiday Hack Challenge 2026",
+            'type'     : "post",
+            'tags'     : "javascript",
+            'url'      : "/Professional%20Projects/SANS%20Holiday%20Hack%20Challenge%202026/5n4ck3y.html",
+            'image'    : "/assets/img/SANS Holiday Hack Challenge 2026/snackey.png",
+            'date'     : "2026-12-17"
         });
     
 
