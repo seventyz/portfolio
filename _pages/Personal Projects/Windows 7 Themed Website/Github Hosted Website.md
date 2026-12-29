@@ -12,7 +12,7 @@ thumbnail: "https://frutigeraeroarchive.org/images/wallpapers/windows_7/windows_
 ---
 # Website link / Overview
 ***
-This website is very basic in content and was my original attempt to make a portfolio, but when creating your own design/theme without implementing anything like Markdown to simplify the process it becomes a never-ending task as you think of new things to add. I stopped working on this project around half a year ago, but thought I would still post an article on what I learned since it helped in creating this website. If I continue this project it would be to remove some of the the filler text on the Posts section of the website, and to continue adding Javascript to help the website truly emulate Windows 7's taskbar and file system.
+The Windows 7 website is very basic in content and was my original attempt to make a portfolio, but when creating your own design/theme without implementing anything like Markdown to simplify the process it becomes a never-ending task as you think of new things to add. I stopped working on this project around half a year ago, but thought I would still post an article on what I learned since it helped in creating this website. If I continue this project it would be to remove some of the the filler text on the Posts section of the website, and to continue adding Javascript to help the website truly emulate Windows 7's taskbar and file system.
 
 Here is the link to the Windows 7 Themed website: [Windows 7 Website](https://seventyz.github.io/)
 {: style="text-align: center;"}
